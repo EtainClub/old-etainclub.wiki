@@ -1,4 +1,5 @@
 # 도움 사례
+- 사용자들이 직접 도움 사례를 Facebook 그룹에 공유
 - [Facebook 이타인클럽 그룹](https://www.facebook.com/groups/497453057500529)
 
 # 도움 사례 예시
