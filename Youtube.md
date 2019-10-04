@@ -1,1 +1,1 @@
-Youtube Channel
+- [이타인클럽 Youtube Channel](https://www.youtube.com/channel/UC5mMQwLKKES3gty0lJKg8Mw)
