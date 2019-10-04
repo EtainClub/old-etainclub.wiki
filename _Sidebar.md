@@ -1,4 +1,5 @@
 * [Home](https://github.com/EtainClub/etainclub/wiki/Home)
-* [How to Use](https://github.com/EtainClub/etainclub/wiki/HowToUse)
-* [FAQ](https://github.com/EtainClub/etainclub/wiki/FAQ)
-* [Use cases](https://github.com/EtainClub/etainclub/wiki/UseCases)
+* [사용법](https://github.com/EtainClub/etainclub/wiki/HowToUse)
+* [자주 묻는 질문](https://github.com/EtainClub/etainclub/wiki/FAQ)
+* [사용사례](https://github.com/EtainClub/etainclub/wiki/UseCases)
+* [앱설치](https://github.com/EtainClub/etainclub/wiki/AppInstall)
