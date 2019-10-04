@@ -3,3 +3,4 @@
 * [자주 묻는 질문](https://github.com/EtainClub/etainclub/wiki/FAQ)
 * [사용사례](https://github.com/EtainClub/etainclub/wiki/UseCases)
 * [앱설치](https://github.com/EtainClub/etainclub/wiki/AppInstall)
+* [Youtube](https://github.com/EtainClub/etainclub/wiki/Youtube)
