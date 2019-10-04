@@ -2,7 +2,7 @@
 
 
 [의뢰인] 도움 요청 내용 작성
-https://ipfs.busy.org/ipfs/QmZ53HuTMfuj5ph9u7DUj58TpvW3qNfC3nPxRN4LgwRV2i
+![](https://ipfs.busy.org/ipfs/QmZ53HuTMfuj5ph9u7DUj58TpvW3qNfC3nPxRN4LgwRV2i)
 
 [의뢰인] 수락 대기
 https://ipfs.busy.org/ipfs/Qmcq5ipZR31Zb3KZ791MHFXDrWksQjtKoSuWLc21iEDGkJ
